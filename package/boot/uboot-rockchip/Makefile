@@ -431,6 +431,13 @@ define U-Boot/nanopi-r6s-rk3588s
     friendlyarm_nanopi-r6s
 endef
 
+define U-Boot/orangepi-cm5-base-rk3588s
+  $(U-Boot/rk358x/Default)
+  NAME:=Orange Pi CM5 Base
+  BUILD_DEVICES:= \
+    xunlong_orangepi-cm5-base
+endef
+
 define U-Boot/rock5a-rk3588s
   $(U-Boot/rk358x/Default)
   NAME:=ROCK 5A
@@ -491,6 +498,7 @@ UBOOT_TARGETS := \
   sige7-rk3588 \
   nanopi-r6c-rk3588s \
   nanopi-r6s-rk3588s \
+  orangepi-cm5-base-rk3588s \
   rock5a-rk3588s \
   rock-5c-rk3588s
 
